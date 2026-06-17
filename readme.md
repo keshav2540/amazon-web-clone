@@ -7,10 +7,10 @@ A front-end clone of the Amazon website built using **HTML** and **CSS**, replic
 ## 📸 Screenshots
 
 ### Homepage - Navbar & Product Section
-![Amazon Clone Homepage](amazonweb\Screenshot 2026-06-17 140854.png)
+![Amazon Clone Homepage](https://github.com/user-attachments/assets/d190645e-f3d6-45b8-8483-cb51b60b5ede)
 
 ### Product Cards & Footer
-![Amazon Clone Footer](amazonweb\Screenshot 2026-06-17 140924.png)
+![Amazon Clone Footer](https://github.com/user-attachments/assets/6a49286f-e9a1-4cc6-94d9-88f5909a9c28)
 
 ---
 
