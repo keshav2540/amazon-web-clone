@@ -1,0 +1,225 @@
+*{
+    margin:0px;
+    padding: 0px;
+    font-family: Arial;
+    border:border-box;
+    color: white;
+}
+.navbar{
+    height:60px;
+    background-color:#0f1111;
+    color: white;
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.navlogo{
+    height: 50px;width: 100px;
+}
+.logo{
+    background-image: url("download.png");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+.border{
+   border:2px solid transparent
+}
+.border:hover{
+    border: 1.5px solid white;
+}
+.address1st{
+    color: #cccccc;
+    font-size:0.85rem;
+    margin-left:20px
+}
+.address2nd{
+    font-size:1rem;
+    margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+.navsearch{
+    display: flex;
+    background-color: pink;
+    width:620px;
+    height:40px;
+    border-radius:2px ;
+    justify-content: space-evenly;
+}
+.navsearch:hover{
+    border: 2px solid orange;
+}
+.searchselect{
+    color:#0f1111;
+    background-color: #f3f3f3;
+    width: 50px;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    text-align:center;
+    border: none;
+}
+.searchinput{
+    color: #0f1111;
+    width: 100%;
+    font-size: 1rem;
+    border:none;
+}
+.searchicon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: #fedb68;
+    border-top-right-radius:4px;
+    border-bottom-right-radius: 4px;
+    color:#0f1111
+}
+span{
+    font-size: 0.7rem;
+}
+.navsecond{
+font-size: 0.85re;
+font-weight: 700;
+}
+.navbarcart i{
+    font-size: 30px;
+}
+.navbarcart{
+    font-size:0.85rem ;
+    font-weight: 700;
+}
+.pannel{
+    height: 40px;
+    background-color:#222f3d;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.panneloption p{
+    display: inline;
+     margin-left: 15px;
+}
+.panneloption{
+    width: 70%;
+    font-size: .85rem;
+   
+}
+.panneldeal{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+.herosection{
+    height: 350px;
+    background-image: url("heroimage.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items:flex-end ;
+}
+.heromessage {
+    background-color: #fff;
+    color: #0f1111;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    width: 80%;
+    margin-bottom: 25px;
+}
+.heromessage p{
+    color: #0f1111;
+}
+.heromessage a{
+    color: #007185;
+    text-decoration: none;
+}
+.shopsection{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+}
+.shopsection p{
+    color:rgb(43, 156, 119)
+}
+.box{
+    width: 20%;
+    height:380px;
+    /* border:2px solid black; */
+    border-radius: 2px;
+    color: #55c3d7;
+    background-color:white;
+    padding: 20px;
+    margin-top: 15px;
+}
+.boximg{
+    height: 300px;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.boxcontent{
+    margin-left:1rem;
+    margin-right: 1rem;
+}
+footer{
+    margin-top: 15px;
+}
+.footpannelone{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+.footpaneeltwo{
+    background-color: #222f3d;
+    height: 300px;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 20px;
+}
+ul a{
+display: block;
+font-size: 0.85rem;
+margin-top: 10px;
+color: #dddddd;
+}
+.footpaneelthree{
+    background-color:#0f1111;
+    color: white;
+    border-top:0.5px solid white;
+    height: 070px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logofooter{
+     background-image: url("download.png");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+.footpan4{
+    background-color: #0f1111;
+    height: 80px;
+    color:white;
+     font-size: 0.7rem;
+    text-align: center;
+}
+.pages{
+     padding-top: 25px;
+}
+.copyright{
+       padding-top:5px;
+}
